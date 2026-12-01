@@ -11,6 +11,12 @@ HyPaper 是一套面向科研和学术写作的 Skills。从选题和文献综�
 [English README](README.en.md) · [中文技能索引](skills/README.zh-CN.md) · [English skill index](skills/README.md)
 
 ## 快速开始
+直接把本仓库的地址丢给你的 AI，让它帮你安装这个 skill 即可：
+
+```text
+帮我安装这个 skill 并配置好依赖：https://github.com/Invalid-Team/HyPaper
+```
+也可以手动安装：
 
 1. 下载或克隆项目，在 Codex 中打开包含 `skills/` 和 `script/` 的项目目录。
 2. 在对话里指定一个 `SKILL.md`，写清目标，并附上相关材料。比如选题笔记、已有论文、实验数据或待修改的稿件。
