@@ -13,4 +13,3 @@
 | [alignment-lab](alignment-lab/SKILL.md) | Helps design and iterate on experiments about language model behavior and AI alignment. |
 | [deep-research](deep-research/SKILL.md) | Finds, verifies, and synthesizes academic literature. Prefers Gemini Search when a key is configured and otherwise uses the current model and available search tools. |
 
-`deep-research`, `figure-designer`, and `paper-writing-coach` share one script and use its `search`, `image`, and `chat` commands, respectively. Keep the relative locations of the `skills/` and `script/` directories when moving or installing the bundle. [script/gemini.mjs](../script/gemini.mjs)
