@@ -8,7 +8,7 @@
 
 [简体中文](README.md) · [Skill index](skills/README.md) · [Changelog](CHANGELOG.md)
 
-HyPaper is a collection of skills for academic research and writing in Codex. Use a skill to refine a research question, review the literature, plan experiments, draft a manuscript, design figures, or prepare a paper for submission.
+HyPaper is a collection of skills for academic research and writing. Use a skill to refine a research question, review the literature, plan experiments, draft a manuscript, design figures, or prepare a paper for submission.
 
 ## Quick start
 
