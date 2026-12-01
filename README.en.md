@@ -12,6 +12,14 @@ HyPaper is a collection of skills for academic research and writing. Use a skill
 
 ## Quick start
 
+Simply drop the URL of this repo into your AI agent and ask it to install the skill:
+
+```text
+Install this skill and set up its dependencies: https://github.com/Invalid-Team/HyPaper
+```
+
+Or install it manually:
+
 1. Download or clone HyPaper and open the project root in Codex.
 2. Ask Codex to read the `SKILL.md` for the task you want to do. Include your goal and any relevant notes, papers, data, or draft text.
 3. Keep the `skills/` and `script/` directories together if you move the project so the skills can find the shared Gemini script.
