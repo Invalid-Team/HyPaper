@@ -1,8 +1,8 @@
 # HyPaper
 
 <p align="center">
-  <a href="https://github.com/Invalid-Team/HyPaper/stargazers"><img src="https://img.shields.io/github/stars/Invalid-Team/HyPaper?style=flat-square&logo=github" alt="GitHub stars"></a>
-  <a href="https://github.com/Invalid-Team/HyPaper/network/members"><img src="https://img.shields.io/github/forks/Invalid-Team/HyPaper?style=flat-square&logo=github" alt="GitHub forks"></a>
+  <a href="https://github.com/Invalid-Team/HyPaper/stargazers"><img src="https://img.shields.io/github/stars/Invalid-Team/HyPaper?style=flat-square&logo=github&label=stars" alt="GitHub stars"></a>
+  <a href="https://github.com/Invalid-Team/HyPaper/network/members"><img src="https://img.shields.io/github/forks/Invalid-Team/HyPaper?style=flat-square&logo=github&label=forks" alt="GitHub forks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square" alt="License">
 </a>
 
