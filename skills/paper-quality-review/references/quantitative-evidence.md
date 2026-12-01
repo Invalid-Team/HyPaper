@@ -1,0 +1,10 @@
+# Review Quantitative Evidence
+
+Start from the central claim and consult the paper, figures and tables, appendices, and available experiment materials. Prioritize choices and missing evidence that could change the conclusion.
+
+1. **Data and evaluation.** Verify dataset versions, sample coverage, splits, metric definitions, and aggregation. Identify the data used for tuning, early stopping, model selection, and final evaluation. If the methods changed after repeated inspection of the test results, assess which results could be affected and whether independent data can verify them.
+2. **Baselines and comparison conditions.** Check whether the strong baselines address the research question and keep a simple control that tests the central mechanism. Verify data, additional information, budgets, tuning, and the evaluation protocol. For results taken from other work, give the source and protocol differences. Limit conclusions to comparison conditions that can be confirmed.
+3. **Main results and uncertainty.** Check whether the effect size and its uncertainty together support the claimed advantage. Identify whether uncertainty comes from test sampling, training initialization, experimental subjects, or another source. Then assess whether the intervals, repeated runs, or statistical tests are appropriate. When comparing methods on the same samples, preserve the pairing of sample-level results. Check that the unit of analysis fits the sampling and experimental design.
+4. **Attribution and scope.** Use ablations or tests of alternative explanations to determine which design choice accounts for the gains. Parameter studies mainly address sensitivity, while the main results address overall effectiveness. Match the evidence to the claim. For claims of robustness or generalization, check whether failure cases, key subgroups, or evaluations across conditions support the claimed scope.
+
+For each finding, give the location of the evidence, the condition or result at issue, the affected claim, and the smallest addition or wording change that would address it. Treat reporting details as minor when they have no substantive effect on the conclusion.
