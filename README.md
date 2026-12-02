@@ -74,7 +74,7 @@ HyPaper 是一套面向科研和学术写作的 Skills。从选题和文献综�
 node script/gemini.mjs --help
 ```
 
-## 来源与致谢
+## 参考
 
 [https://github.com/HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)
 
